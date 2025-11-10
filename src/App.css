@@ -28,16 +28,16 @@ section {
 }
 
 h2 {
-  color: #00bcd4;
+  color: #E9E217;
   margin-bottom: 25px;
 }
 
 a {
-  color: #00bcd4;
+  color: #AB8C2C;
 }
 
 a:hover {
-  color: #4dd0e1;
+  color: #AB8C2C;
   text-decoration: underline;
 }
 
@@ -99,7 +99,7 @@ a:hover {
 }
 
 .nav a:hover {
-  border-bottom: 2px solid #00bcd4;
+  border-bottom: 2px solid #218EAB;
 }
 
 
@@ -182,7 +182,7 @@ a:hover {
 }
 
 .skills-list li {
-  background-color: #00bcd4; 
+  background-color: #218EAB;
   color: #0f1621;
   padding: 10px 20px;
   border-radius: 25px;
